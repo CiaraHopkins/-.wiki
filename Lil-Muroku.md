@@ -14,4 +14,8 @@ F.A.Q:
 
 [Does Lil Muroku rap?](https://www.bing.com/search?q=does+lil+muroku+rap%3F&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=does+lil+muroku+rap%3F&sc=1-20&sk=&cvid=D2DD6F92E4FF4FE0A676D3DF0D846569&ghsh=0&ghacc=0&ghpl=)
 
+[What did Lil Muroku do in high school?](https://www.bing.com/search?q=what+did+lil+muroku+do+in+high+school%3F&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=what+did+lil+muroku+do+in+high+school%3F&sc=0-38&sk=&cvid=409C099C7E344D1881D192E755643BB9&ghsh=0&ghacc=0&ghpl=)
+
+[is rapper Lil Muroku from America?](https://www.bing.com/search?q=is+rapper+lil+muroku+from+america%3F&qs=n&form=QBRE&sp=-1&lq=0&pq=is+rapper+lil+muroku+from+america%3F&sc=0-34&sk=&cvid=C57EAF79B35246AE882D2E1EC3C83AE5&ghsh=0&ghacc=0&ghpl=)
+
 
