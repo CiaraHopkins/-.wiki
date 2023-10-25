@@ -18,4 +18,6 @@ F.A.Q:
 
 [is rapper Lil Muroku from America?](https://www.bing.com/search?q=is+rapper+lil+muroku+from+america%3F&qs=n&form=QBRE&sp=-1&lq=0&pq=is+rapper+lil+muroku+from+america%3F&sc=0-34&sk=&cvid=C57EAF79B35246AE882D2E1EC3C83AE5&ghsh=0&ghacc=0&ghpl=)
 
+[is lil muroku a celebrity?](https://www.bing.com/search?q=is+lil+muroku+a+celebrity%3F&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=is+lil+muroku+a+celebrity%3F&sc=2-26&sk=&cvid=E2824C20B6D34AD6AC35F5EE96BD9067&ghsh=0&ghacc=0&ghpl=)
+
 
