@@ -16,11 +16,8 @@ F.A.Q:
 
 [What did Lil Muroku do in high school?](https://www.bing.com/search?q=what+did+lil+muroku+do+in+high+school%3F&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=what+did+lil+muroku+do+in+high+school%3F&sc=0-38&sk=&cvid=409C099C7E344D1881D192E755643BB9&ghsh=0&ghacc=0&ghpl=)
 
-[is rapper Lil Muroku from America?](https://www.bing.com/search?q=is+rapper+lil+muroku+from+america%3F&qs=n&form=QBRE&sp=-1&lq=0&pq=is+rapper+lil+muroku+from+america%3F&sc=0-34&sk=&cvid=C57EAF79B35246AE882D2E1EC3C83AE5&ghsh=0&ghacc=0&ghpl=)
 
 [is lil muroku a celebrity?](https://www.bing.com/search?q=is+lil+muroku+a+celebrity%3F&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=is+lil+muroku+a+celebrity%3F&sc=2-26&sk=&cvid=E2824C20B6D34AD6AC35F5EE96BD9067&ghsh=0&ghacc=0&ghpl=)
-
-[lil muroku is what](https://www.bing.com/search?q=lil+muroku+is+what&qs=MT&pq=lil+muroku+is%C2%A0&sc=9-14&cvid=60D07B6AEA1C4CB1AC2E3B1890606174&FORM=QBRE&sp=1&ghc=1&lq=0)
 
 
 [who is damarius maewether?](https://www.bing.com/search?q=who+is+damarius+maewether%3F&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=who+is+damarius+maewether&sc=4-25&sk=&cvid=2583723A9C7441389515F5C1A54C2899&ghsh=0&ghacc=0&ghpl=)
