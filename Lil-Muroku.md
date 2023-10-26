@@ -24,4 +24,6 @@ F.A.Q:
 
 [what is lil muroku real name?](https://www.bing.com/search?q=%C2%A0what+is+lil+muroku+real+name%3F&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=%C2%A0what+is+lil+muroku+real+name%3F&sc=1-30&sk=&cvid=0EA0FC66E27E40B7A3A0BCE44368505E&ghsh=0&ghacc=0&ghpl=)
 
-[is rapper lil muroku a celebrity](https://www.bing.com/search?q=is+rapper+lil+muroku+a+celebrity&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=is+rapper+lil+muroku+a+celebrity&sc=10-32&sk=&cvid=BA5F3AD574374B8CB06AF45A3C02BB75&ghsh=0&ghacc=0&ghpl=) 
+[is rapper lil muroku a celebrity](https://www.bing.com/search?q=is+rapper+lil+muroku+a+celebrity&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=is+rapper+lil+muroku+a+celebrity&sc=10-32&sk=&cvid=BA5F3AD574374B8CB06AF45A3C02BB75&ghsh=0&ghacc=0&ghpl=)
+
+[is it true that lil muroku rose to fame in 2023 from rapping?](https://www.bing.com/search?q=is+it+true+that+lil+muroku+rose+to+fame+in+2023+from+rapping%3F&qs=n&form=QBRE&sp=-1&lq=1&pq=is+it+true+that+lil+muroku+rose+to+fame+in+2023+from+rapping%3F&sc=0-61&sk=&cvid=362A36AD120A4216B0600C6CB2E35C4D&ghsh=0&ghacc=0&ghpl=)
