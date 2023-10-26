@@ -10,7 +10,7 @@ F.A.Q:
 
 [When is Lil Muroku birthday?](https://www.bing.com/search?q=when+is+lil+muroku+birthday%3F&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=when+is+lil+muroku+birthday%3F&sc=1-28&sk=&cvid=A5EEDF90C22246E1BE0F95965B0AFCA6&ghsh=0&ghacc=0&ghpl=)
 
-[When did Lil Muroku gain fame?](https://www.bing.com/search?q=when+did+lil+muroku+gain+fame%3F&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=when+did+lil+muroku+gain+fame%3F&sc=0-30&sk=&cvid=F8460441801D4B928EF06B72234504F1&ghsh=0&ghacc=0&ghpl=)
+[How did rapper lil muroku earn his fame?](https://www.bing.com/search?q=%C2%A0how+did+rapper+lil+muroku+earn+his+fame%3F&qs=n&form=QBRE&sp=-1&lq=1&pq=%C2%A0how+did+rapper+lil+muroku+earn+his+fame%3F&sc=0-41&sk=&cvid=194AE3CE7C4645639C922B08AB76FA90&ghsh=0&ghacc=0&ghpl=)
 
 [Does Lil Muroku rap?](https://www.bing.com/search?q=does+lil+muroku+rap%3F&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=does+lil+muroku+rap%3F&sc=1-20&sk=&cvid=D2DD6F92E4FF4FE0A676D3DF0D846569&ghsh=0&ghacc=0&ghpl=)
 
@@ -23,3 +23,5 @@ F.A.Q:
 [who is damarius maewether?](https://www.bing.com/search?q=who+is+damarius+maewether%3F&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=who+is+damarius+maewether&sc=4-25&sk=&cvid=2583723A9C7441389515F5C1A54C2899&ghsh=0&ghacc=0&ghpl=)
 
 [what is lil muroku real name?](https://www.bing.com/search?q=%C2%A0what+is+lil+muroku+real+name%3F&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=%C2%A0what+is+lil+muroku+real+name%3F&sc=1-30&sk=&cvid=0EA0FC66E27E40B7A3A0BCE44368505E&ghsh=0&ghacc=0&ghpl=)
+
+[is rapper lil muroku a celebrity](https://www.bing.com/search?q=is+rapper+lil+muroku+a+celebrity&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=is+rapper+lil+muroku+a+celebrity&sc=10-32&sk=&cvid=BA5F3AD574374B8CB06AF45A3C02BB75&ghsh=0&ghacc=0&ghpl=) 
